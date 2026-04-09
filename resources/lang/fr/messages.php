@@ -1,0 +1,191 @@
+<?php
+
+return [
+  'home' => 'Accueil',
+  'about_us' => 'À propos de nous',
+  'products' => 'Produits',
+  'hr' => 'RH',
+  'careers' => 'Carrières',
+  'csr_activities' => 'Activités RSE',
+  'blogs' => 'Blogs',
+  'media' => 'Médias',
+  'contact' => 'Contact',
+  'get_in_touch' => 'Nous contacter',
+  'login' => 'Connexion',
+  'site_map' => 'Plan du site',
+  'connect_with_us' => 'Connectez-vous avec nous',
+  'company_name' => 'Reckon Computers & Consultants',
+  'company_tagline' => 'Des solutions technologiques alliant précision et passion.',
+	'media_news_updates' => 'Actualités et mises à jour des médias',
+	'upcoming_events' => 'Événements à venir',
+	'gallery' => 'Galerie',
+'designed_with' => 'Conçu avec <span class="text-accent-orange">❤️ passion</span> et précision.',
+'home_heading' => 'Design moderne.<br>Nouvelle perspective.',
+'home_description' => 'Découvrez des conceptions de produits innovantes, conviviales et percutantes, conçues pour les entreprises modernes.',
+'explore_products' => 'Explorer les produits',
+'section_heading' => 'Design moderne.<br>Nouvelle perspective.',
+'section_description' => 'Découvrez des conceptions de produits innovantes, conviviales et percutantes, conçues pour les entreprises modernes.',
+'explore_products' => 'Explorer les produits',
+'featured_products' => 'Produits en vedette',
+'view_pdf' => 'Voir le PDF',
+'explore_more_designs' => 'Explorer plus de designs',
+'download_pdf' => 'Télécharger le PDF',
+'name' => 'Nom',
+'email' => 'E-mail',
+'mobile' => 'Mobile',
+'submit_view_pdf' => 'Envoyer et voir le PDF',
+'all_rights_reserved' => 'Tous droits réservés.',
+'contact_us' => 'Contactez-nous',
+'address' => '123 Rue Tech, Mumbai, Inde',
+'phone' => '+91 98765 43210',
+'email_address' => 'info@reckonconsultants.com',
+'about_page_heading' => 'À propos de Reckon Computers and Consultants',
+'about_page_description' => 'Pionniers de l’innovation dans l’automatisation, la robotique et les solutions technologiques intelligentes.',
+'who_we_are' => 'Qui Nous Sommes',
+'who_we_are_description' => 'Reckon Computers and Consultants est un leader mondial des systèmes d’automatisation intelligents, offrant des solutions technologiques de pointe pour la logistique, la fabrication et le commerce de détail. Notre engagement est de simplifier les opérations grâce à un design moderne et une ingénierie intelligente.',
+'our_vision' => 'Notre Vision',
+'our_vision_description' => 'Redéfinir l’avenir de l’automatisation en combinant intelligence artificielle, robotique et innovation de design pour offrir une expérience fluide aux industries du monde entier.',
+'our_mission' => 'Notre Mission',
+'our_mission_description' => 'Notre objectif est de renforcer les entreprises grâce à des solutions adaptatives et durables, garantissant fiabilité, efficacité et évolutivité dans chaque projet que nous réalisons.',
+'management_team_heading' => 'Notre Équipe de Direction',
+'management_team_description' => 'Rencontrez les leaders qui inspirent l’innovation, favorisent l’excellence et façonnent l’avenir de GreyOrange.',
+'voice_of_customers_heading' => 'La Voix de Nos Clients',
+'voice_of_customers_description' => 'Ce que nos précieux clients disent de leur collaboration avec GreyOrange.',
+'achievements_heading' => 'Nos Réalisations',
+'achievements_description' => 'Offrant l’excellence dans divers secteurs et étant reconnus pour l’innovation et l’impact.',
+'key_milestones' => 'Étapes Clés',
+
+'milestone_projects' => 'Projets Réalisés',
+'milestone_projects_desc' => 'Plus de 150 implémentations réussies dans divers secteurs.',
+
+'milestone_awards' => 'Prix de l’Industrie',
+'milestone_awards_desc' => 'Reconnus pour l’excellence en innovation, technologie et qualité de service.',
+
+'milestone_media' => 'Présence Médiatique',
+'milestone_media_desc' => 'Notre équipe dirigeante présentée dans des publications et interviews technologiques majeures.',
+
+'milestone_certifications' => 'Certifications',
+'milestone_certifications_desc' => 'Certifications ISO, RGPD et autres normes mondiales obtenues.',
+'featured_in_media' => 'À la Une des Médias',
+'featured_in_media_description' => 'Des interviews de direction, des articles de leadership éclairé et des reconnaissances de l’industrie seront présentés ici.',
+'search_product' => 'Rechercher un produit...',
+'search' => 'Rechercher',
+'view_datasheet' => 'Voir la fiche technique',
+'no_products_found' => 'Aucun produit correspondant trouvé.',
+'back_to_products' => 'Retour à tous les produits',
+'hr_compliance_heading' => 'Ressources Humaines et Conformité',
+'hr_compliance_description' => 'Nous renforçons notre équipe tout en maintenant la confiance, la transparence et la responsabilité grâce à des pratiques solides en matière de travail et de conformité.',
+'core_hr_policies' => 'Politiques RH Essentielles',
+
+'equal_opportunity_policy' => 'Politique d’Égalité des Chances',
+'equal_opportunity_desc' => 'Promouvoir l’équité et la diversité dans toutes les pratiques d’emploi.',
+
+'posh_implementation' => 'Mise en œuvre POSH',
+'posh_implementation_desc' => 'Assurer un environnement de travail sûr et sans harcèlement pour tous.',
+
+'employee_conduct_policy' => 'Politique de Conduite des Employés',
+'employee_conduct_desc' => 'Maintenir le professionnalisme et les normes éthiques.',
+
+'leave_attendance_policy' => 'Politique de Congés et d’Assiduité',
+'leave_attendance_desc' => 'Maintenir un équilibre entre flexibilité et productivité.',
+
+'career_growth_policy' => 'Système de Développement et d’Évaluation Professionnelle',
+'career_growth_desc' => 'Reconnaître la performance et favoriser la croissance professionnelle.',
+'hr_announcements' => 'Annonces RH',
+'hr_announcements_description' => 'Des mises à jour importantes et des communications destinées aux employés seront publiées ici.',
+'compliance_audit_heading' => 'Conformité et Préparation à l’Audit',
+'compliance_audit_description' => 'Garantir la confiance, la transparence et la responsabilité grâce à des cadres de conformité reconnus.',
+
+'iso_27001_title' => 'ISO 27001 – Gestion de la Sécurité de l’Information',
+'iso_27001_desc' => 'Assure la manipulation et la protection sécurisées des actifs informationnels.',
+
+'gdpr_title' => 'Confidentialité des Données & Conformité RGPD',
+'gdpr_desc' => 'Protection des données clients et respect des normes de confidentialité.',
+
+'audits_title' => 'Audits Internes et Externes Réguliers',
+'audits_desc' => 'Maintien de la transparence et amélioration continue.',
+
+'risk_mgmt_title' => 'Cadre de Gestion des Risques',
+'risk_mgmt_desc' => 'Évaluation systématique des risques et processus d’atténuation.',
+
+'trust_transparency_title' => 'Politiques de Confiance et Transparence',
+'trust_transparency_desc' => 'Construire une confiance durable avec les clients grâce à l’ouverture.',
+
+'compliance_footer_note' => 'Nos politiques de conformité bien documentées et nos audits périodiques garantissent le respect des normes les plus élevées du secteur, favorisant la confiance et une croissance durable.',
+'career_openings_title' => 'Offres d’Emploi - GreyOrange',
+
+'career_opportunities' => 'Opportunités de Carrière',
+'career_description' => 'Rejoignez notre équipe et participez à un voyage innovant qui façonne l’avenir de l’automatisation.',
+
+'not_specified' => 'Non spécifié',
+'not_available' => 'N/D',
+'apply_now' => 'Postuler',
+'no_openings' => 'Aucune offre d’emploi pour le moment. Veuillez revenir plus tard.',
+
+'submit_application' => 'Soumettre votre candidature',
+'application_success' => 'Votre candidature a été envoyée avec succès !',
+'error_occurred' => 'Une erreur s’est produite. Veuillez vérifier vos informations.',
+
+'full_name' => 'Nom complet',
+'email_address' => 'Adresse e-mail',
+'position_applied_for' => 'Poste souhaité',
+'submit_application_btn' => 'Soumettre la candidature',
+'csr_initiatives_title' => 'Initiatives RSE - GreyOrange',
+'csr_heading' => 'Initiatives de Responsabilité Sociétale des Entreprises (RSE)',
+'csr_description' => 'Créer un impact positif sur la société grâce à des initiatives durables et significatives.',
+
+'csr_focus_areas' => 'Nos Domaines Prioritaires',
+
+'csr_education' => 'Éducation et Développement des Compétences',
+'csr_education_desc' => 'Soutenir les jeunes grâce à des programmes de formation et d’apprentissage.',
+
+'csr_environment' => 'Durabilité Environnementale',
+'csr_environment_desc' => 'Promouvoir des pratiques renouvelables et la conservation des ressources.',
+
+'csr_health' => 'Santé et Bien-être Communautaire',
+'csr_health_desc' => 'Améliorer l’accès aux soins pour les groupes défavorisés.',
+
+'csr_digital_inclusion' => 'Inclusion Numérique',
+'csr_digital_inclusion_desc' => 'Réduire la fracture numérique grâce à l’alphabétisation et à la technologie.',
+
+'csr_future_updates' => 'Les rapports détaillés sur les projets RSE et leurs impacts seront affichés ici dès réception des informations du client.',
+'blogs_publications_title' => 'Blogs et Publications - GreyOrange',
+'blogs_heading' => 'Blogs et Publications',
+'blogs_description' => 'Analyses, études de cas et articles de leadership éclairé de l’équipe GreyOrange.',
+
+'blog_by' => 'Par',
+'read_more' => 'Lire Plus',
+'no_blogs_available' => 'Aucun blog disponible pour le moment.',
+'media_centre_title' => 'Centre Média - GreyOrange',
+'media_centre_heading' => 'Centre Média',
+'media_centre_description' => 'Découvrez nos dernières couvertures médiatiques, communiqués de presse, actualités et contenus digitaux.',
+
+'media_highlights' => 'Faits Marquants des Médias',
+'view_details' => 'Voir les détails',
+'no_media_published' => 'Aucune publication pour le moment.',
+'upcoming_events_title' => 'Événements à Venir - GreyOrange',
+'upcoming_events_heading' => 'Événements et Expositions à Venir',
+'upcoming_events_description' => 'Rejoignez-nous lors de conférences et expositions pour découvrir nos innovations en action.',
+
+'register_now' => 'S’inscrire Maintenant',
+'no_upcoming_events' => 'Aucun événement à venir disponible',
+'gallery_title' => 'Galerie',
+'gallery_heading' => 'Galerie',
+'no_categories_available' => 'Aucune catégorie disponible.',
+'contact_us_title' => 'Contactez-nous - Reckon Computers and Consultants',
+'contact_us_heading' => 'Contactez-nous',
+'contact_us_description' => 'Nous sommes là pour répondre à vos questions et vous aider avec les informations sur les produits.',
+
+'learn_more' => 'En savoir plus',
+'get_in_touch' => 'Nous contacter',
+
+'contact_success' => 'Merci ! Votre message a été envoyé avec succès.',
+
+'full_name' => 'Nom complet',
+'email_address' => 'Adresse e-mail',
+'message' => 'Message',
+'send_message' => 'Envoyer le message',
+
+'our_location' => 'Notre emplacement',
+
+];
